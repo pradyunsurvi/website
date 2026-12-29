@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biodegradable vs. Plastic Lab — Decomposition Comparison</title>
+    <meta
+      name="description"
+      content="Compare real-world decomposition timelines of biodegradable materials, bioplastics, and petroleum plastics. Credited equally to CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="Biodegradable vs. Plastic Lab" />
+    <meta
+      property="og:description"
+      content="An interactive scientific comparison lab exploring how long everyday organic, bioplastic, and synthetic materials persist across soil, compost, marine, and landfill environments."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="index">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Biodegradable vs. Plastic Lab</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html" aria-current="page">Overview</a>
+          <a class="nav-link" href="compare.html">Compare</a>
+          <a class="nav-link" href="materials.html">Materials</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <a class="header-cta" href="compare.html">Open Comparator</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+          data-menu-toggle
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="compare.html">Compare</a>
+        <a href="materials.html">Materials</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Split Hero -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="kicker">Environmental Materials Science</p>
+              <h1 class="display-title">How long does everyday waste actually remain?</h1>
+              <p class="lead">
+                Biodegradable leaves return to soil within weeks. Petroleum polymers break into smaller shards
+                yet persist for centuries. Inspect twelve common specimens side by side across compost, soil,
+                marine water, and landfill conditions.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="compare.html">Compare two materials</a>
+                <a class="btn btn-secondary" href="materials.html">Browse 12 specimens</a>
+              </div>
+              <div class="meta-line" style="margin-top: 6px;">
+                <span>12 catalogued specimens</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span>4 environmental models</span>
+                <span class="meta-sep" aria-hidden="true">&middot;</span>
+                <span>Linear &amp; logarithmic scales</span>
+              </div>
+            </div>
+
+            <figure class="hero-figure">
+              <div class="media-frame">
+                <img
+                  src="assets/images/hero-bench.jpg"
+                  alt="Overhead laboratory bench comparing dried banana leaf, cotton cloth, jute twine, and bagasse pulp on the left with PET strip, blue polyethylene film, polystyrene cube, and nylon cord on the right, separated by a brass caliper and glass petri dish."
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">
+                <span>Plate 01 &mdash; Left: natural organic fibers</span>
+                <span>Right: petroleum-derived polymers</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Equal Visual Prominence Co-Credit Band -->
+      <section class="cocredit-band" aria-label="Project credits">
+        <div class="container">
+          <div class="cocredit-row">
+            <div class="cocredit-side cocredit-side--left">
+              <span class="cocredit-role">Academic Host &amp; Lab Partner</span>
+              <span class="cocredit-name">CMR School, Kundapally</span>
+            </div>
+            <span class="cocredit-divider" aria-hidden="true"></span>
+            <div class="cocredit-side cocredit-side--right">
+              <span class="cocredit-role">Digital Platform &amp; Support</span>
+              <a
+                class="cocredit-name"
+                href="https://oroindia.com"
+                rel="noopener noreferrer"
+              >Powered by Oroindia.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Signature Feature: Animated Decomposition Timeline -->
+      <section class="lab-section" id="timeline">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header-copy">
+              <p class="kicker">Decomposition Benchmark</p>
+              <h2 class="section-title">Animated persistence timeline</h2>
+              <p class="body-copy">
+                Switch environments to observe how oxygen, heat, and moisture reshape breakdown rates.
+                Toggle between a logarithmic scale (1 day to 1,000 years) and a linear scale to see why
+                short-lived organic matter vanishes beside long-chain plastics.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-instrument" data-timeline-instrument>
+            <div class="instrument-toolbar">
+              <div class="toolbar-group">
+                <span class="toolbar-label" id="env-group-label">Environment</span>
+                <div class="segmented" role="group" aria-labelledby="env-group-label" data-env-switch>
+                  <button class="seg-btn is-active" type="button" data-env="compost" aria-pressed="true">Home compost</button>
+                  <button class="seg-btn" type="button" data-env="soil" aria-pressed="false">Garden soil</button>
+                  <button class="seg-btn" type="button" data-env="marine" aria-pressed="false">Marine water</button>
+                  <button class="seg-btn" type="button" data-env="landfill" aria-pressed="false">Landfill</button>
+                </div>
+              </div>
+
+              <div class="toolbar-group">
+                <span class="toolbar-label" id="scale-group-label">Axis scale</span>
+                <div class="segmented" role="group" aria-labelledby="scale-group-label" data-scale-switch>
+                  <button class="seg-btn is-active" type="button" data-scale="log" aria-pressed="true">Logarithmic</button>
+                  <button class="seg-btn" type="button" data-scale="linear" aria-pressed="false">Linear</button>
+                </div>
+
+                <button class="btn btn-ghost" type="button" data-replay-timeline>
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M13.5 8A5.5 5.5 0 1 1 11.9 4.1L13.5 5.5M13.5 2V5.5H10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Replay bars
+                </button>
+              </div>
+            </div>
+
+            <div class="instrument-body">
+              <div class="timeline-ruler-wrap" aria-hidden="true">
+                <div class="ruler-heading">Specimen</div>
+                <div class="ruler-track" data-ruler-track></div>
+                <div class="ruler-heading ruler-heading--right">Estimated time</div>
+              </div>
+
+              <div class="timeline-rows" data-timeline-rows></div>
+
+              <div class="timeline-detail-note" data-timeline-note aria-live="polite">
+                <span>Select or focus any specimen row to inspect its chemical bond and disposal note.</span>
+                <span class="tabular" data-env-summary>Active condition: Home compost (moist, aerated, 20&ndash;35 &deg;C)</span>
+              </div>
+            </div>
+
+            <div class="instrument-footer">
+              <div class="legend-row">
+                <span class="class-tag class-tag--bio">Biodegradable organic</span>
+                <span class="class-tag class-tag--compost">Compostable bioplastic</span>
+                <span class="class-tag class-tag--plastic">Synthetic plastic</span>
+              </div>
+              <span>Horizontal whiskers mark published min&ndash;max ranges.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Column Field Evidence Plates -->
+      <section class="lab-section lab-section--surface">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header-copy">
+              <p class="kicker">Why Rates Differ by Orders of Magnitude</p>
+              <h2 class="section-title">Molecular structure dictates the outcome</h2>
+              <p class="body-copy">
+                Decomposition is not simply getting smaller. Organic materials mineralize back into
+                carbon dioxide, water, and humus via microbial enzymes; most petroleum plastics only
+                fragment into microscopic particles.
+              </p>
+            </div>
+          </div>
+
+          <div class="evidence-grid">
+            <article class="evidence-plate">
+              <div class="plate-media">
+                <img
+                  src="assets/images/soil-cross.jpg"
+                  alt="Macro cross-section inside a glass soil observation chamber showing dark humus, decomposing dry leaves, and white fungal hyphae."
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="plate-body">
+                <span class="class-tag class-tag--bio">Microbial mineralization</span>
+                <h3>Enzymes cleave ester and glycosidic bonds</h3>
+                <p class="body-copy">
+                  Fungi and soil bacteria recognize repeating oxygen-linked bridges inside cellulose,
+                  starch, and plant lignin. When moisture and oxygen are present, those chains unzip
+                  into simple sugars and nutrients that nourish new roots.
+                </p>
+                <div class="plate-bond-box">
+                  <div class="meta-line" style="margin-bottom: 8px;">
+                    <span>Schematic: Cellulose / Ester Link</span>
+                    <span class="meta-sep" aria-hidden="true">&middot;</span>
+                    <span>Hydrolyzable C&ndash;O bridge</span>
+                  </div>
+                  <svg class="bond-svg" viewBox="0 0 420 56" role="img" aria-label="Diagram showing enzyme cleavage at a carbon-oxygen glycosidic bond in a natural polymer chain.">
+                    <line x1="20" y1="28" x2="115" y2="28" stroke="#1a6642" stroke-width="2.5" />
+                    <rect x="28" y="14" width="66" height="28" rx="4" fill="#e2f0e8" stroke="#1a6642" stroke-width="1.5" />
+                    <text x="61" y="33" text-anchor="middle" font-size="11" font-weight="700" fill="#134e32">Glucose</text>
+                    <circle cx="145" cy="28" r="11" fill="#ffffff" stroke="#1a6642" stroke-width="2" />
+                    <text x="145" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#134e32">O</text>
+                    <line x1="115" y1="28" x2="134" y2="28" stroke="#1a6642" stroke-width="2.5" />
+                    <line x1="156" y1="28" x2="176" y2="28" stroke="#1a6642" stroke-width="2.5" stroke-dasharray="3 3" />
+                    <line x1="166" y1="8" x2="166" y2="48" stroke="#8a510c" stroke-width="1.8" stroke-dasharray="3 2" />
+                    <text x="166" y="7" text-anchor="middle" font-size="9" font-weight="600" fill="#8a510c">enzyme</text>
+                    <rect x="178" y="14" width="66" height="28" rx="4" fill="#e2f0e8" stroke="#1a6642" stroke-width="1.5" />
+                    <text x="211" y="33" text-anchor="middle" font-size="11" font-weight="700" fill="#134e32">Glucose</text>
+                    <line x1="244" y1="28" x2="274" y2="28" stroke="#1a6642" stroke-width="2.5" />
+                    <text x="288" y="32" font-size="14" font-weight="700" fill="#42524a">&rarr;</text>
+                    <text x="310" y="32" font-size="11" font-weight="600" fill="#134e32">CO&#8322; + H&#8322;O + Humus</text>
+                  </svg>
+                </div>
+              </div>
+            </article>
+
+            <article class="evidence-plate">
+              <div class="plate-media">
+                <img
+                  src="assets/images/plastic-dish.jpg"
+                  alt="Weathered synthetic plastic shards including a clear PET fragment, slate-blue HDPE cap edge, and abraded white foam inside a glass petri dish."
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="plate-body">
+                <span class="class-tag class-tag--plastic">Mechanical fragmentation</span>
+                <h3>Stable carbon&ndash;carbon backbones resist microbes</h3>
+                <p class="body-copy">
+                  Conventional polymers such as polyethylene and polystyrene link carbon atoms directly
+                  to other carbon atoms with high bond energy. Sunlight and wave abrasion crack them
+                  into microplastics without digesting the molecule itself.
+                </p>
+                <div class="plate-bond-box">
+                  <div class="meta-line" style="margin-bottom: 8px;">
+                    <span>Schematic: Polyethylene (LDPE / HDPE)</span>
+                    <span class="meta-sep" aria-hidden="true">&middot;</span>
+                    <span>Non-hydrolyzable C&ndash;C chain</span>
+                  </div>
+                  <svg class="bond-svg" viewBox="0 0 420 56" role="img" aria-label="Diagram showing a continuous carbon-carbon backbone typical of petroleum plastics that breaks only mechanically into microplastics.">
+                    <line x1="22" y1="28" x2="250" y2="28" stroke="#244a75" stroke-width="2.5" />
+                    <circle cx="38" cy="28" r="10" fill="#e4ecf5" stroke="#244a75" stroke-width="1.8" />
+                    <text x="38" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#1a3759">C</text>
+                    <circle cx="80" cy="28" r="10" fill="#e4ecf5" stroke="#244a75" stroke-width="1.8" />
+                    <text x="80" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#1a3759">C</text>
+                    <circle cx="122" cy="28" r="10" fill="#e4ecf5" stroke="#244a75" stroke-width="1.8" />
+                    <text x="122" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#1a3759">C</text>
+                    <circle cx="164" cy="28" r="10" fill="#e4ecf5" stroke="#244a75" stroke-width="1.8" />
+                    <text x="164" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#1a3759">C</text>
+                    <circle cx="206" cy="28" r="10" fill="#e4ecf5" stroke="#244a75" stroke-width="1.8" />
+                    <text x="206" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#1a3759">C</text>
+                    <text x="122" y="10" text-anchor="middle" font-size="9" font-weight="600" fill="#8e2929">UV &amp; abrasion only</text>
+                    <text x="266" y="32" font-size="14" font-weight="700" fill="#42524a">&rarr;</text>
+                    <text x="286" y="32" font-size="11" font-weight="600" fill="#8e2929">Microplastic fragments</text>
+                  </svg>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three-Column Lab Reading Guide -->
+      <section class="lab-section">
+        <div class="container">
+          <div class="guide-ledger">
+            <div class="guide-item">
+              <span class="guide-index">01</span>
+              <h3>Side-by-side comparator</h3>
+              <p class="body-copy">
+                Pair any two specimens, scrub across 500 simulated years, watch remaining mass
+                change inside dual decay jars, and inspect the SVG mass-loss curve.
+              </p>
+              <a class="guide-link" href="compare.html">Open Comparator &rarr;</a>
+            </div>
+
+            <div class="guide-item">
+              <span class="guide-index">02</span>
+              <h3>12-specimen catalogue</h3>
+              <p class="body-copy">
+                Filter and sort organic fibers, certified compostable bioplastics, and conventional
+                plastics. Open any entry to view full cross-environment timing bars.
+              </p>
+              <a class="guide-link" href="materials.html">Browse Materials &rarr;</a>
+            </div>
+
+            <div class="guide-item">
+              <span class="guide-index">03</span>
+              <h3>Classroom protocol &amp; credits</h3>
+              <p class="body-copy">
+                Follow a five-step school soil-jar observation checklist, estimate annual plastic
+                swaps, and learn about the partnership behind this lab.
+              </p>
+              <a class="guide-link" href="about.html">Read Methodology &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <span class="footer-brand">Biodegradable vs. Plastic Lab</span>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="compare.html">Compare</a>
+            <a href="materials.html">Materials</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credit-row">
+          <div class="cocredit-side cocredit-side--left">
+            <span class="cocredit-role">Co-Created By</span>
+            <span class="cocredit-name">CMR School, Kundapally</span>
+          </div>
+          <span class="cocredit-divider" aria-hidden="true"></span>
+          <div class="cocredit-side cocredit-side--right">
+            <span class="cocredit-role">Co-Created By</span>
+            <a class="cocredit-name" href="https://oroindia.com" rel="noopener noreferrer">Powered by Oroindia.com</a>
+          </div>
+        </div>
+
+        <p class="footer-note">
+          Decomposition times are educational ranges synthesized from published environmental testing. Actual rates vary with climate, thickness, oxygen, and microbial activity.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
